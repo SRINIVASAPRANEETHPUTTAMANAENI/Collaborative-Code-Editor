@@ -1,0 +1,15 @@
+Dependency Directories
+/node_modules
+
+Environment Variables
+CRITICAL: HIDES YOUR API KEYS AND DB CREDENTIALS
+.env
+
+Build Output
+/dist
+/build
+/out
+
+Operating System Files
+.DS_Store
+Thumbs.db
